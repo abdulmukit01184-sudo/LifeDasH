@@ -1,0 +1,6 @@
+{
+  "name": "LifeDash",
+  "description": "LifeDash is a responsive, highly stylized daily tracker with habit checklists, mood tracking, stats, streaks, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
